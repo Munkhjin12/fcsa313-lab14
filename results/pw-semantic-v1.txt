@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:53:9 › demo-v1.html › семантик — үүрэг ба хүртээмжийн нэр (145ms)
+
+  1 passed (608ms)

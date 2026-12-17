@@ -1,0 +1,149 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /Users/munkhjin/Documents/Codex/2026-12-17/f/work/py312/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/munkhjin/Documents/Codex/2026-12-17/f/outputs/fcsa313-lab14
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1
+collecting ... collected 17 items
+
+tests_ai_code_only/test_observed.py::test_address_as_implemented[-False] PASSED [  5%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[plain-False] PASSED [ 11%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[@example.org-True] FAILED [ 17%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[@-True] FAILED [ 23%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[user@campus-True] FAILED [ 29%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[u.ser@campus-True] FAILED [ 35%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@b@c.mn-True] FAILED [ 41%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[mail@unit.mn-True] PASSED [ 47%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@test.com-False] PASSED [ 52%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[A@TEST.COM-True] PASSED [ 58%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@mytest.com-True] PASSED [ 64%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[12ab!xy-weak] PASSED [ 70%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[mondays!-medium] PASSED [ 76%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[89898989-medium] PASSED [ 82%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[abcd1234-strong] PASSED [ 88%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[!8!!!!!!-medium] PASSED [ 94%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[\u04e9\u043d\u04e9\u04e9\u0434\u04e9\u04401-strong] PASSED [100%]
+
+=================================== FAILURES ===================================
+________________ test_address_as_implemented[@example.org-True] ________________
+
+address = '@example.org', result = True
+
+    @pytest.mark.parametrize(("address", "result"), [
+        ("", False),
+        ("plain", False),
+        ("@example.org", True),
+        ("@", True),
+        ("user@campus", True),
+        ("u.ser@campus", True),
+        ("a@b@c.mn", True),
+        ("mail@unit.mn", True),
+        ("a@test.com", False),
+        ("A@TEST.COM", True),
+        ("a@mytest.com", True),
+    ])
+    def test_address_as_implemented(address, result):
+>       assert is_valid_email(address) is result
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('@example.org')
+
+tests_ai_code_only/test_observed.py:20: AssertionError
+_____________________ test_address_as_implemented[@-True] ______________________
+
+address = '@', result = True
+
+    @pytest.mark.parametrize(("address", "result"), [
+        ("", False),
+        ("plain", False),
+        ("@example.org", True),
+        ("@", True),
+        ("user@campus", True),
+        ("u.ser@campus", True),
+        ("a@b@c.mn", True),
+        ("mail@unit.mn", True),
+        ("a@test.com", False),
+        ("A@TEST.COM", True),
+        ("a@mytest.com", True),
+    ])
+    def test_address_as_implemented(address, result):
+>       assert is_valid_email(address) is result
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('@')
+
+tests_ai_code_only/test_observed.py:20: AssertionError
+________________ test_address_as_implemented[user@campus-True] _________________
+
+address = 'user@campus', result = True
+
+    @pytest.mark.parametrize(("address", "result"), [
+        ("", False),
+        ("plain", False),
+        ("@example.org", True),
+        ("@", True),
+        ("user@campus", True),
+        ("u.ser@campus", True),
+        ("a@b@c.mn", True),
+        ("mail@unit.mn", True),
+        ("a@test.com", False),
+        ("A@TEST.COM", True),
+        ("a@mytest.com", True),
+    ])
+    def test_address_as_implemented(address, result):
+>       assert is_valid_email(address) is result
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('user@campus')
+
+tests_ai_code_only/test_observed.py:20: AssertionError
+________________ test_address_as_implemented[u.ser@campus-True] ________________
+
+address = 'u.ser@campus', result = True
+
+    @pytest.mark.parametrize(("address", "result"), [
+        ("", False),
+        ("plain", False),
+        ("@example.org", True),
+        ("@", True),
+        ("user@campus", True),
+        ("u.ser@campus", True),
+        ("a@b@c.mn", True),
+        ("mail@unit.mn", True),
+        ("a@test.com", False),
+        ("A@TEST.COM", True),
+        ("a@mytest.com", True),
+    ])
+    def test_address_as_implemented(address, result):
+>       assert is_valid_email(address) is result
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('u.ser@campus')
+
+tests_ai_code_only/test_observed.py:20: AssertionError
+__________________ test_address_as_implemented[a@b@c.mn-True] __________________
+
+address = 'a@b@c.mn', result = True
+
+    @pytest.mark.parametrize(("address", "result"), [
+        ("", False),
+        ("plain", False),
+        ("@example.org", True),
+        ("@", True),
+        ("user@campus", True),
+        ("u.ser@campus", True),
+        ("a@b@c.mn", True),
+        ("mail@unit.mn", True),
+        ("a@test.com", False),
+        ("A@TEST.COM", True),
+        ("a@mytest.com", True),
+    ])
+    def test_address_as_implemented(address, result):
+>       assert is_valid_email(address) is result
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('a@b@c.mn')
+
+tests_ai_code_only/test_observed.py:20: AssertionError
+=========================== short test summary info ============================
+FAILED tests_ai_code_only/test_observed.py::test_address_as_implemented[@example.org-True]
+FAILED tests_ai_code_only/test_observed.py::test_address_as_implemented[@-True]
+FAILED tests_ai_code_only/test_observed.py::test_address_as_implemented[user@campus-True]
+FAILED tests_ai_code_only/test_observed.py::test_address_as_implemented[u.ser@campus-True]
+FAILED tests_ai_code_only/test_observed.py::test_address_as_implemented[a@b@c.mn-True]
+========================= 5 failed, 12 passed in 0.02s =========================

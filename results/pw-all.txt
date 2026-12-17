@@ -1,0 +1,10 @@
+
+Running 5 tests using 2 workers
+
+  ✓  2 [chromium] › tests_pw/layout-change.spec.ts:6:7 › v2 дээр товчийг нэг div дотор шилжүүлэх туршилт (187ms)
+  ✓  1 [chromium] › tests_pw/login.spec.ts:41:11 › demo-v1.html › анхны id локатор (199ms)
+  ✓  3 [chromium] › tests_pw/login.spec.ts:53:9 › demo-v1.html › семантик — үүрэг ба хүртээмжийн нэр (95ms)
+  ✓  4 [chromium] › tests_pw/login.spec.ts:47:11 › demo-v2.html › self-healing — маягтын илгээх товч (95ms)
+  ✓  5 [chromium] › tests_pw/login.spec.ts:53:9 › demo-v2.html › семантик — үүрэг ба хүртээмжийн нэр (94ms)
+
+  5 passed (992ms)

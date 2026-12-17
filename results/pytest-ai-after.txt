@@ -1,0 +1,42 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /Users/munkhjin/Documents/Codex/2026-12-17/f/work/py312/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/munkhjin/Documents/Codex/2026-12-17/f/outputs/fcsa313-lab14
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1
+collecting ... collected 32 items
+
+tests_ai/test_validators.py::test_accept_when_all_four_hold[one-character-local] PASSED [  3%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[multiple-dots] PASSED [  6%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[leading-dot-allowed-by-rule-2] PASSED [  9%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[exact-case-policy] PASSED [ 12%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[mixed-case-policy] PASSED [ 15%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[subdomain-not-blocked] PASSED [ 18%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[similar-domain] PASSED [ 21%]
+tests_ai/test_validators.py::test_accept_when_all_four_hold[blocked-name-in-local] PASSED [ 25%]
+tests_ai/test_validators.py::test_rule_1_exactly_one_at[empty] PASSED    [ 28%]
+tests_ai/test_validators.py::test_rule_1_exactly_one_at[missing-sign] PASSED [ 31%]
+tests_ai/test_validators.py::test_rule_1_exactly_one_at[adjacent-signs] PASSED [ 34%]
+tests_ai/test_validators.py::test_rule_1_exactly_one_at[separated-signs] PASSED [ 37%]
+tests_ai/test_validators.py::test_rule_1_exactly_one_at[three-signs] PASSED [ 40%]
+tests_ai/test_validators.py::test_rule_2_domain_needs_dot[no-dot] PASSED [ 43%]
+tests_ai/test_validators.py::test_rule_2_domain_needs_dot[dot-on-left] PASSED [ 46%]
+tests_ai/test_validators.py::test_rule_2_domain_needs_dot[empty-domain] PASSED [ 50%]
+tests_ai/test_validators.py::test_rule_3_local_part_required PASSED      [ 53%]
+tests_ai/test_validators.py::test_rule_4_reserved_domain PASSED          [ 56%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[length-0] PASSED [ 59%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[length-7-both] PASSED [ 62%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[length-7-numeric] PASSED [ 65%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[letters-only] PASSED [ 68%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[digits-only] PASSED [ 71%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[neither] PASSED [ 75%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[no-digit] PASSED [ 78%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[no-letter] PASSED [ 81%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[first-digit] PASSED [ 84%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[last-digit] PASSED [ 87%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[one-letter] PASSED [ 90%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[both-with-symbols] PASSED [ 93%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[mongolian] PASSED [ 96%]
+tests_ai/test_validators.py::test_strength_by_length_and_character_classes[length-above-8] PASSED [100%]
+
+============================== 32 passed in 0.01s ==============================
