@@ -20,11 +20,13 @@ AI-гаар тест бичүүлээд аль нь буруугаа олох н
 
 
 def is_valid_email(email):
-    if "@" not in email:
+    parts = email.split("@")
+    if len(parts) != 2:
         return False
-    if email.endswith("@test.com"):
-        return False
-    return True
+
+    local, domain = parts
+    # Дүрэм 4-т домэйныг өгөгдсөн бичлэгээр нь яг таг харьцуулна.
+    return bool(local) and "." in domain and domain != "test.com"
 
 
 def password_strength(pw):
