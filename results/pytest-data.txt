@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /Users/munkhjin/Documents/Codex/2026-12-17/f/work/py312/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/munkhjin/Documents/Codex/2026-12-17/f/outputs/fcsa313-lab14
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1
+collecting ... collected 35 items
+
+test_check_data.py::test_wrong_number_of_records[0] PASSED               [  2%]
+test_check_data.py::test_wrong_number_of_records[19] PASSED              [  5%]
+test_check_data.py::test_wrong_number_of_records[21] PASSED              [  8%]
+test_check_data.py::test_valid_age[1] PASSED                             [ 11%]
+test_check_data.py::test_valid_age[119] PASSED                           [ 14%]
+test_check_data.py::test_valid_age[30] PASSED                            [ 17%]
+test_check_data.py::test_valid_age[001] PASSED                           [ 20%]
+test_check_data.py::test_invalid_age[0-RANGE] PASSED                     [ 22%]
+test_check_data.py::test_invalid_age[-5-RANGE] PASSED                    [ 25%]
+test_check_data.py::test_invalid_age[120-RANGE] PASSED                   [ 28%]
+test_check_data.py::test_invalid_age[199-RANGE] PASSED                   [ 31%]
+test_check_data.py::test_invalid_age[19.5-TYPE] PASSED                   [ 34%]
+test_check_data.py::test_invalid_age[twenty-TYPE] PASSED                 [ 37%]
+test_check_data.py::test_invalid_age[1_1-TYPE] PASSED                    [ 40%]
+test_check_data.py::test_space_only_is_one_missing_value[name] PASSED    [ 42%]
+test_check_data.py::test_space_only_is_one_missing_value[email] PASSED   [ 45%]
+test_check_data.py::test_space_only_is_one_missing_value[age] PASSED     [ 48%]
+test_check_data.py::test_space_only_is_one_missing_value[country] PASSED [ 51%]
+test_check_data.py::test_space_only_is_one_missing_value[role] PASSED    [ 54%]
+test_check_data.py::test_valid_email[q.a+3@example.org] PASSED           [ 57%]
+test_check_data.py::test_valid_email[x@lab.example.org] PASSED           [ 60%]
+test_check_data.py::test_valid_email[g12@unit-1.mn] PASSED               [ 62%]
+test_check_data.py::test_csv_email_must_be_structured[no.example.org] PASSED [ 65%]
+test_check_data.py::test_csv_email_must_be_structured[a@@b.mn] PASSED    [ 68%]
+test_check_data.py::test_csv_email_must_be_structured[a@b] PASSED        [ 71%]
+test_check_data.py::test_csv_email_must_be_structured[a@.com] PASSED     [ 74%]
+test_check_data.py::test_csv_email_must_be_structured[a..b@unit.org] PASSED [ 77%]
+test_check_data.py::test_csv_email_must_be_structured[ab@-x.mn] PASSED   [ 80%]
+test_check_data.py::test_identical_spelling_only PASSED                  [ 82%]
+test_check_data.py::test_physical_line_after_quoted_newline PASSED       [ 85%]
+test_check_data.py::test_bad_width_does_not_hide_age_problem PASSED      [ 88%]
+test_check_data.py::test_supplied_bad_file_exercises_all_required_checks PASSED [ 91%]
+test_check_data.py::test_v1_errors PASSED                                [ 94%]
+test_check_data.py::test_short_records_are_not_misread_as_email_or_age PASSED [ 97%]
+test_check_data.py::test_regenerated_data_matches_the_request PASSED     [100%]
+
+============================== 35 passed in 0.02s ==============================

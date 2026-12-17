@@ -1,0 +1,15 @@
+name,email,age,country,role
+Dana Lake,dana@example.org,1,MN,reader
+Lira Tol,lira@example.org,119,JP,editor
+Mika Pell,mika@example.org,0,FI,reviewer
+Nara Lee,nara@example.org,120,MN,editor
+Olen Mir,olen.example.org,19,LT,reader
+Tovi Naa,tovi@@example.org,37,PT,reviewer
+,ano@example.org,31,IT,editor
+Sena Gol,sena@example.org,9.5,CA,reader
+Rami Tau,dana@example.org,58,GH,reviewer
+Avra Roe,avraroe@domain,27,"  ",editor
+Jani Tess,,35,FI,reader
+Enna Sol,enna@example.org,,SE,reviewer
+Tara Nil,tara@example.org,30,MN,
+Mio Tora,Dana@example.org,33,IS,editor

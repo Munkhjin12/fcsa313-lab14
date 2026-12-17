@@ -1,0 +1,15 @@
+Өгөгдлийн мөр = 14
+COUNT — 14 мөр, хүлээсэн 20
+RANGE мөр 4 — age=0 зөвшөөрсөн муж 1–119
+RANGE мөр 5 — age=120 зөвшөөрсөн муж 1–119
+FORMAT мөр 6 — email='olen.example.org'
+FORMAT мөр 7 — email='tovi@@example.org'
+EMPTY мөр 8 — name хоосон
+TYPE мөр 9 — age='9.5' бүхэл тоо биш
+EMPTY мөр 11 — country хоосон
+FORMAT мөр 11 — email='avraroe@domain'
+EMPTY мөр 12 — email хоосон
+EMPTY мөр 13 — age хоосон
+EMPTY мөр 14 — role хоосон
+DUP мөр 2, 10 — 'dana@example.org' давхардсан
+Нийт асуудал = 13

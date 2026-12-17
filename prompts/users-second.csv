@@ -1,0 +1,22 @@
+name,email,age,country,role
+Never put @ in the name field. Use made-up two-word names and no personal data. Each email must use example.org. Pick reader, editor or reviewer for role. Use the following twenty (email, age) pairs, one pair per row, without changing their numbers. Stop at m20.
+m01@example.org,32
+m02@example.org,46
+m03@example.org,20
+m04@example.org,83
+m05@example.org,19
+m06@example.org,34
+m07@example.org,51
+m08@example.org,24
+m09@example.org,35
+m10@example.org,60
+m11@example.org,45
+m12@example.org,55
+m13@example.org,39
+m14@example.org,21
+m15@example.org,29
+m16@example.org,40
+m17@example.org,43
+m18@example.org,48
+m19@example.org,72
+m20@example.org,26
