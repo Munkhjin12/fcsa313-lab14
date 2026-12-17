@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /Users/munkhjin/Documents/Codex/2026-12-17/f/work/py312/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/munkhjin/Documents/Codex/2026-12-17/f/outputs/fcsa313-lab14
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1
+collecting ... collected 17 items
+
+tests_ai_code_only/test_observed.py::test_address_as_implemented[-False] PASSED [  5%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[plain-False] PASSED [ 11%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[@example.org-True] PASSED [ 17%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[@-True] PASSED [ 23%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[user@campus-True] PASSED [ 29%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[u.ser@campus-True] PASSED [ 35%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@b@c.mn-True] PASSED [ 41%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[mail@unit.mn-True] PASSED [ 47%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@test.com-False] PASSED [ 52%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[A@TEST.COM-True] PASSED [ 58%]
+tests_ai_code_only/test_observed.py::test_address_as_implemented[a@mytest.com-True] PASSED [ 64%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[12ab!xy-weak] PASSED [ 70%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[mondays!-medium] PASSED [ 76%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[89898989-medium] PASSED [ 82%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[abcd1234-strong] PASSED [ 88%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[!8!!!!!!-medium] PASSED [ 94%]
+tests_ai_code_only/test_observed.py::test_password_as_implemented[\u04e9\u043d\u04e9\u04e9\u0434\u04e9\u04401-strong] PASSED [100%]
+
+============================== 17 passed in 0.01s ==============================

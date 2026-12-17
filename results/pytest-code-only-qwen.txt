@@ -1,0 +1,106 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-8.4.2, pluggy-1.7.0 -- /Users/munkhjin/Documents/Codex/2026-12-17/f/work/py312/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/munkhjin/Documents/Codex/2026-12-17/f/outputs/fcsa313-lab14
+configfile: pyproject.toml
+plugins: platformdirs-4.15.1
+collecting ... collected 7 items
+
+tests_ai_code_only/qwen_sample.py::test_is_valid_email[example@example.com-True] PASSED [ 14%]
+tests_ai_code_only/qwen_sample.py::test_is_valid_email[invalid-email@domain.com-False] FAILED [ 28%]
+tests_ai_code_only/qwen_sample.py::test_is_valid_email[password1234567890-weak] FAILED [ 42%]
+tests_ai_code_only/qwen_sample.py::test_is_valid_email[Password1234567890-medium] FAILED [ 57%]
+tests_ai_code_only/qwen_sample.py::test_password_strength[password1234567890-strong] PASSED [ 71%]
+tests_ai_code_only/qwen_sample.py::test_password_strength[WeakPassword1234567890-weak] FAILED [ 85%]
+tests_ai_code_only/qwen_sample.py::test_password_strength[Password1234567890!-medium] FAILED [100%]
+
+=================================== FAILURES ===================================
+_____________ test_is_valid_email[invalid-email@domain.com-False] ______________
+
+email = 'invalid-email@domain.com', expected = False
+
+    @pytest.mark.parametrize("email, expected", [
+        ("example@example.com", True),
+        ("invalid-email@domain.com", False),
+        ("password1234567890", "weak"),
+        ("Password1234567890", "medium")
+    ])
+    def test_is_valid_email(email, expected):
+>       assert is_valid_email(email) == expected
+E       AssertionError: assert True == False
+E        +  where True = is_valid_email('invalid-email@domain.com')
+
+tests_ai_code_only/qwen_sample.py:15: AssertionError
+_________________ test_is_valid_email[password1234567890-weak] _________________
+
+email = 'password1234567890', expected = 'weak'
+
+    @pytest.mark.parametrize("email, expected", [
+        ("example@example.com", True),
+        ("invalid-email@domain.com", False),
+        ("password1234567890", "weak"),
+        ("Password1234567890", "medium")
+    ])
+    def test_is_valid_email(email, expected):
+>       assert is_valid_email(email) == expected
+E       AssertionError: assert False == 'weak'
+E        +  where False = is_valid_email('password1234567890')
+
+tests_ai_code_only/qwen_sample.py:15: AssertionError
+________________ test_is_valid_email[Password1234567890-medium] ________________
+
+email = 'Password1234567890', expected = 'medium'
+
+    @pytest.mark.parametrize("email, expected", [
+        ("example@example.com", True),
+        ("invalid-email@domain.com", False),
+        ("password1234567890", "weak"),
+        ("Password1234567890", "medium")
+    ])
+    def test_is_valid_email(email, expected):
+>       assert is_valid_email(email) == expected
+E       AssertionError: assert False == 'medium'
+E        +  where False = is_valid_email('Password1234567890')
+
+tests_ai_code_only/qwen_sample.py:15: AssertionError
+_____________ test_password_strength[WeakPassword1234567890-weak] ______________
+
+pw = 'WeakPassword1234567890', expected = 'weak'
+
+    @pytest.mark.parametrize("pw, expected", [
+        ("password1234567890", "strong"),
+        ("WeakPassword1234567890", "weak"),
+        ("Password1234567890!", "medium")
+    ])
+    def test_password_strength(pw, expected):
+>       assert password_strength(pw) == expected
+E       AssertionError: assert 'strong' == 'weak'
+E         
+E         - weak
+E         + strong
+
+tests_ai_code_only/qwen_sample.py:23: AssertionError
+______________ test_password_strength[Password1234567890!-medium] ______________
+
+pw = 'Password1234567890!', expected = 'medium'
+
+    @pytest.mark.parametrize("pw, expected", [
+        ("password1234567890", "strong"),
+        ("WeakPassword1234567890", "weak"),
+        ("Password1234567890!", "medium")
+    ])
+    def test_password_strength(pw, expected):
+>       assert password_strength(pw) == expected
+E       AssertionError: assert 'strong' == 'medium'
+E         
+E         - medium
+E         + strong
+
+tests_ai_code_only/qwen_sample.py:23: AssertionError
+=========================== short test summary info ============================
+FAILED tests_ai_code_only/qwen_sample.py::test_is_valid_email[invalid-email@domain.com-False]
+FAILED tests_ai_code_only/qwen_sample.py::test_is_valid_email[password1234567890-weak]
+FAILED tests_ai_code_only/qwen_sample.py::test_is_valid_email[Password1234567890-medium]
+FAILED tests_ai_code_only/qwen_sample.py::test_password_strength[WeakPassword1234567890-weak]
+FAILED tests_ai_code_only/qwen_sample.py::test_password_strength[Password1234567890!-medium]
+========================= 5 failed, 2 passed in 0.02s ==========================
